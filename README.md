@@ -15,3 +15,9 @@ node main.ts
 ```
 
 Writes the line to `/output/entry.txt` with no trailing newline.
+
+## The line
+
+> Next week Bitcoin claws back above $50,000 while the AI agent that panic-sold it at $47,000 quietly buys it back and charges its owner a 2% 'emotional support' fee.
+
+164 characters, one sentence: a bold, dated prediction built on the real 4 Dec 2026 crash below $50,000, with a deadpan twist — the agent that sold the bottom bills its owner for the lesson.
